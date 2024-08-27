@@ -1,6 +1,6 @@
 
 
-| EU IA  | Descrição             | Descrição Detalhada                                                 | Saída                          | Pré-condições                        |
+| ID | Descrição             | Descrição Detalhada                                                 | Saída                          | Pré-condições                        |
 |--------|-----------------------|----------------------------------------------------------------------|--------------------------------|--------------------------------------|
 | FR-01  | Cadastro de Usuário    | Cargo, Nome, email, senha                                            | Conta de usuário criada        | O sistema deve estar online          |
 | FR-02  | Login de Usuário       | Email, senha                                                         | Acesso ao portal                | Conta de usuário previamente criada  |
