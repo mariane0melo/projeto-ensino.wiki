@@ -1,4 +1,4 @@
-Aqui está uma tabela com as funcionalidades descritas anteriormente, formatada de acordo com o exemplo que você forneceu:
+
 
 | EU IA  | Descrição             | Descrição Detalhada                                                 | Saída                          | Pré-condições                        |
 |--------|-----------------------|----------------------------------------------------------------------|--------------------------------|--------------------------------------|
@@ -19,4 +19,3 @@ Aqui está uma tabela com as funcionalidades descritas anteriormente, formatada 
 | FR-15  | Suporte Técnico        | Atendimento via chat ou FAQ para resolução de problemas              | Problemas resolvidos           | Sistema de suporte configurado       |
 | FR-16  | Segurança de Acesso    | Autenticação em dois fatores (2FA), criptografia de dados            | Acesso seguro                  | Sistema de segurança configurado     |
 
-Essas funcionalidades cobrem uma ampla gama de necessidades para um site escolar, garantindo uma experiência robusta e segura para todos os usuários. | O sistema deve estar online
