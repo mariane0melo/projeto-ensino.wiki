@@ -1,0 +1,13 @@
+
+| EU IA  | Descrição                      | Descrição Detalhada                                                           | Saída                              | Pré-condições                     |
+|--------|--------------------------------|--------------------------------------------------------------------------------|------------------------------------|-----------------------------------|
+| RNF-01 | Desempenho                      | O sistema deve ser capaz de suportar até 1000 usuários simultâneos sem degradação de desempenho. | Resposta rápida em todas as operações | Infraestrutura escalável         |
+| RNF-02 | Disponibilidade                 | O sistema deve estar disponível 99,9% do tempo durante o horário escolar (7h às 18h). | Alta disponibilidade                | Monitoramento e redundância      |
+| RNF-03 | Usabilidade                     | A interface deve ser intuitiva e fácil de usar para usuários de todas as idades, com um máximo de 3 cliques para acessar funcionalidades comuns. | Usuários satisfeitos                | Design centrado no usuário       |
+| RNF-04 | Segurança                       | O sistema deve usar criptografia SSL/TLS para todas as comunicações e armazenar senhas com hashing seguro. | Comunicação segura e dados protegidos | Certificados SSL/TLS configurados |
+| RNF-05 | Compatibilidade                 | O site deve ser compatível com os principais navegadores (Chrome, Firefox, Safari, Edge) e dispositivos móveis. | Acesso consistente em diferentes plataformas | Design responsivo               |
+| RNF-06 | Escalabilidade                  | A arquitetura do sistema deve permitir fácil expansão para acomodar um aumento de 50% no número de usuários. | Capacidade de escalamento            | Infraestrutura preparada para expansão |
+| RNF-07 | Tempo de Resposta               | O tempo de resposta para carregar qualquer página ou funcionalidade deve ser inferior a 2 segundos. | Carregamento rápido                 | Servidores e rede otimizados     |
+| RNF-08 | Manutenibilidade                | O sistema deve ser modular e documentado para permitir fácil manutenção e atualizações sem interrupção dos serviços. | Manutenção eficiente                | Código modular e bem documentado |
+| RNF-09 | Backup e Recuperação de Desastres | Deve ser realizado backup automático diário, com capacidade de recuperação de dados em até 24 horas após um incidente. | Dados recuperados rapidamente       | Plano de backup e recuperação    |
+| RNF-10 | Conformidade com LGPD           | O sistema deve estar em conformidade com a Lei Geral de Proteção de Dados (LGPD), garantindo a privacidade e proteção dos dados dos usuários. | Conformidade legal                  | Políticas e procedimentos adequados |
