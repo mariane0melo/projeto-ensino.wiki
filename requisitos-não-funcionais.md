@@ -1,5 +1,5 @@
 
-| EU IA  | Descrição                      | Descrição Detalhada                                                           | Saída                              | Pré-condições                     |
+| id  | Descrição                      | Descrição Detalhada                                                           | Saída                              | Pré-condições                     |
 |--------|--------------------------------|--------------------------------------------------------------------------------|------------------------------------|-----------------------------------|
 | RNF-01 | Desempenho                      | O sistema deve ser capaz de suportar até 1000 usuários simultâneos sem degradação de desempenho. | Resposta rápida em todas as operações | Infraestrutura escalável         |
 | RNF-02 | Disponibilidade                 | O sistema deve estar disponível 99,9% do tempo durante o horário escolar (7h às 18h). | Alta disponibilidade                | Monitoramento e redundância      |
