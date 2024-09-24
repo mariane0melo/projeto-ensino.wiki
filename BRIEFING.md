@@ -5,7 +5,7 @@
 >Educacional
 
 3. Qual o publico alvo da empresa?
->alunos, professores e responsaveis
+>Alunos, professores e responsaveis
 
 4. O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? ou todos?
 >
@@ -21,5 +21,5 @@
 >ClassDojo, Google Classroom e Edmodo
 
 9. Qual o prazo de lançamento do produto?
->
+> Dois meses
 10. Vamos fazer um contrato, ok?
