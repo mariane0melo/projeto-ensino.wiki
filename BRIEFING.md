@@ -18,7 +18,7 @@
 >[ClassApp](https://www.classapp.com.br/), [Agenda Edu](https://www.agendaedu.com/) e [Remind](https://www.remind.com/)
 
 8. Quais são as 3 referencias de sites modelo?
->[ClassDojo](https://www.classdojo.com/pt-br/), [Google Classroom](https://classroom.google.com/) e 
+>[ClassDojo](https://www.classdojo.com/pt-br/) e [Google Classroom](https://classroom.google.com/)  
 
 9. Qual o prazo de lançamento do produto?
 > Dois meses
