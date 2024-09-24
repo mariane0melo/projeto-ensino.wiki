@@ -2,9 +2,11 @@
 > EduConecta
 
 2. Qual o segmento da empresa?
->
+>Educacional
+
 3. Qual o publico alvo da empresa?
->
+>alunos, professores e responsaveis
+
 4. O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? ou todos?
 >
 5. A empresa possui Marca ou Manual de Identidade Visual?
