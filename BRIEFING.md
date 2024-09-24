@@ -12,11 +12,16 @@
 5. A empresa possui Marca ou Manual de Identidade Visual?
 >
 6. Qual o objetivo do projeto?
->
+>Facilitar a comunicação e o compartilhamento de informações entre alunos, professores e responsáveis, promovendo uma maior integração entre os envolvidos no processo educativo.
 7. Quais são os 3 principais concorrentes da empresa?
->
+>ClassApp – plataforma de comunicação escolar.
+Agenda Edu – app de comunicação entre escola e família.
+Remind – ferramenta de mensagens para escolas.
 8. Quais são as 3 referencias de sites modelo?
->
+>ClassDojo – site de comunicação entre professores e pais.
+Google Classroom – plataforma de gestão escolar online.
+Edmodo – plataforma de interação entre professores e alunos.
+
 9. Qual o prazo de lançamento do produto?
 >
 10. Vamos fazer um contrato, ok?
