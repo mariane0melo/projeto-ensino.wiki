@@ -1,7 +1,7 @@
 1. Qual o nome da empresa? 
 > EduConecta
 
-2. Qual o seguimento da empresa?
+2. Qual o segmento da empresa?
 3. Qual o publico alvo da empresa?
 4. O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? ou todos?
 5. A empresa possui Marca ou Manual de Identidade Visual?
