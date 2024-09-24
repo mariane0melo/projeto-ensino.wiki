@@ -8,9 +8,9 @@
 >Alunos, professores e responsaveis
 
 4. O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? ou todos?
->
+>Site
 5. A empresa possui Marca ou Manual de Identidade Visual?
->
+>Ainda não possui uma marca ou manual de identidade visual definido.
 6. Qual o objetivo do projeto?
 >Facilitar a comunicação e o compartilhamento de informações entre alunos, professores e responsáveis, promovendo uma maior integração entre os envolvidos no processo educativo.
 
