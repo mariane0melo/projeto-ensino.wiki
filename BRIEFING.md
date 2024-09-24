@@ -1,4 +1,5 @@
-1. Qual o nome da empresa? * EduConecta
+1. Qual o nome da empresa? 
+> EduConecta
 
 2. Qual o seguimento da empresa?
 3. Qual o publico alvo da empresa?
