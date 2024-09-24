@@ -1,5 +1,6 @@
 1. Qual o nome da empresa?
-EduConecta
+* EduConecta
+
 2. Qual o seguimento da empresa?
 3. Qual o publico alvo da empresa?
 4. O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? ou todos?
