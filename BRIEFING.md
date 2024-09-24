@@ -1,4 +1,4 @@
-[Agenda Edu](https://www.agendaedu.com/)1. Qual o nome da empresa? 
+1. Qual o nome da empresa? 
 > EduConecta
 
 2. Qual o segmento da empresa?
@@ -15,10 +15,10 @@
 >Facilitar a comunicação e o compartilhamento de informações entre alunos, professores e responsáveis, promovendo uma maior integração entre os envolvidos no processo educativo.
 
 7. Quais são os 3 principais concorrentes da empresa?
->ClassApp, Agenda Edu e Remind
+>[ClassApp](https://www.classapp.com.br/), [Agenda Edu](https://www.agendaedu.com/) e [Remind](https://www.remind.com/)
 
 8. Quais são as 3 referencias de sites modelo?
->ClassDojo, Google Classroom e Edmodo
+>[ClassDojo](https://www.classdojo.com/pt-br/), [Google Classroom](https://classroom.google.com/) e 
 
 9. Qual o prazo de lançamento do produto?
 > Dois meses
